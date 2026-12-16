@@ -1,12 +1,12 @@
 {
-  "version": "10071800",
-  "extracted_on": "2026-11-30",
+  "version": "10071810",
+  "extracted_on": "2026-12-16",
   "images": 819,
   "units": 377,
   "scope": "JP素材一覧のunit_icon_unit_1xxxxx全件。衣装違い・NPC・特殊ユニットを含む。",
-  "manifest": "https://prd-priconne-redive.akamaized.net/dl/Resources/10071800/Jpn/AssetBundles/iOS/manifest/unit2_assetmanifest",
-  "names": "https://github.com/Expugn/priconne-database/tree/1e972d0fe688ee17efba6bc3569921168332d307",
-  "database_sha256": "a77b7230832bee3ca47ee000d21a40700d61b95656c186f353a05667f6a9fb90",
+  "manifest": "https://prd-priconne-redive.akamaized.net/dl/Resources/10071810/Jpn/AssetBundles/iOS/manifest/unit2_assetmanifest",
+  "names": "https://github.com/Expugn/priconne-database/tree/dadb2295f0b96a4009fda986ba5ec50bf070c847",
+  "database_sha256": "5f6cf2cdf63e4cb4655f92df6cc78f5f83417dce486967a43fc8b8c2260eac5e",
   "format": "WebP lossless",
   "checks": "Master database SHA256 and bundle sizes/MD5 validated before extraction.",
   "automatic_updates": true
